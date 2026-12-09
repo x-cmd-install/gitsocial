@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 15676362,
       "digest": "sha256:5d896c3734fb2de2b7faadc676cdcb33d1a05052723e63baf40777f6d9f096c3",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-11-21T23:56:32Z",
       "updated_at": "2026-11-21T23:56:35Z",
       "browser_download_url": "https://github.com/gitsocial-org/gitsocial/releases/download/v0.31.0/gitsocial_0.31.0_darwin_amd64.zip"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 12786978,
       "digest": "sha256:ce8d20064f6f11d2b403f1ffa89987ac0ee9c264ce824daa5d005e9798b8b47b",
-      "download_count": 42,
+      "download_count": 44,
       "created_at": "2026-11-21T23:56:32Z",
       "updated_at": "2026-11-21T23:56:36Z",
       "browser_download_url": "https://github.com/gitsocial-org/gitsocial/releases/download/v0.31.0/gitsocial_0.31.0_linux_amd64.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 11700962,
       "digest": "sha256:ac81656916723a25cfcb0e1aa4d694b04c313d47e7bf4805d8ec7a8ff94616d2",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-11-21T23:56:32Z",
       "updated_at": "2026-11-21T23:56:35Z",
       "browser_download_url": "https://github.com/gitsocial-org/gitsocial/releases/download/v0.31.0/gitsocial_0.31.0_linux_arm64.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 13049765,
       "digest": "sha256:1699a290644f5aa0956b931834b351d1abda5faff305ff15e254771d727e2d04",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-11-21T23:56:32Z",
       "updated_at": "2026-11-21T23:56:35Z",
       "browser_download_url": "https://github.com/gitsocial-org/gitsocial/releases/download/v0.31.0/gitsocial_0.31.0_windows_amd64.zip"
