@@ -38,7 +38,7 @@ Total: **208,536** lines of code across **1009** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 132 · **Forks**: 5 · **Open issues**: 0 · **Contributors**: 5
+- **Stars**: 131 · **Forks**: 5 · **Open issues**: 0 · **Contributors**: 5
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **208,536** lines of code across **1009** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 2 | 0 | 0 | 0 | 0 | 13 |
-| last60d | 2026-10-12 | 4 | 0 | 0 | 0 | 0 | 101 |
-| 90d | 2026-09-12 | 7 | 0 | 0 | 0 | 0 | 324 |
-| last180d | 2026-06-14 | 23 | 0 | 0 | 0 | 0 | 649 |
-| 360d | 2025-12-16 | 45 | 0 | 0 | 0 | 0 | 773 |
-| last720d | 2024-12-21 | 61 | 0 | 0 | 0 | 0 | 774 |
+| 30d | 2026-11-12 | 2 | 0 | 0 | 0 | 0 | 13 |
+| last60d | 2026-10-13 | 4 | 0 | 0 | 0 | 0 | 101 |
+| 90d | 2026-09-13 | 7 | 0 | 0 | 0 | 0 | 324 |
+| last180d | 2026-06-15 | 23 | 0 | 0 | 0 | 0 | 649 |
+| 360d | 2025-12-17 | 45 | 0 | 0 | 0 | 0 | 773 |
+| last720d | 2024-12-22 | 61 | 0 | 0 | 0 | 0 | 774 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for gitsocial lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T16:21:14Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T16:46:22Z._
