@@ -14,14 +14,14 @@ x install gitsocial
 
 ## 代码洞察
 
-合计: **256,633** 行代码（覆盖前 5 种语言、共 **1353** 个文件）。
+合计: **257,211** 行代码（覆盖前 5 种语言、共 **1354** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 228,324 | 17,801 | 19,288 | 1072 |
-| JavaScript | 19,477 | 2,744 | 1,334 | 163 |
-| Json | 6,090 | 0 | 0 | 101 |
-| Sh | 1,568 | 517 | 195 | 15 |
+| Go | 228,849 | 17,831 | 19,319 | 1073 |
+| JavaScript | 19,491 | 2,745 | 1,336 | 163 |
+| Json | 6,112 | 0 | 0 | 101 |
+| Sh | 1,585 | 522 | 199 | 15 |
 | Css | 1,023 | 479 | 6 | 2 |
 
 ## 源代码
@@ -32,44 +32,44 @@ x install gitsocial
 
 ## 发布
 
-- **最新版本**: `v0.31.0` (2026-11-21)
-- **最近提交**: 2026-12-15
+- **最新版本**: `v0.32.0` (2026-12-15)
+- **最近提交**: 2026-12-16
 - **Release 含资产**: 11 个
 
 ## 流行度
 
-- **Star**: 131 · **Fork**: 5 · **开放 issue**: 0 · **贡献者**: 5
+- **Star**: 132 · **Fork**: 5 · **开放 issue**: 0 · **贡献者**: 5
 
 ## 累计统计
 
-- **发布数**: 61 · **已合并 PR**: 0 · **开放 PR**: 0 · **已关闭 issue**: 0 · **开放 issue**: 0 · **提交数**: 1213
+- **发布数**: 62 · **已合并 PR**: 0 · **开放 PR**: 0 · **已关闭 issue**: 0 · **开放 issue**: 0 · **提交数**: 1220
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 1 | 0 | 0 | 0 | 0 | 446 |
-| last60d | 2026-10-16 | 3 | 0 | 0 | 0 | 0 | 516 |
-| 90d | 2026-09-16 | 7 | 0 | 0 | 0 | 0 | 676 |
-| last180d | 2026-06-18 | 23 | 0 | 0 | 0 | 0 | 1085 |
-| 360d | 2025-12-20 | 44 | 0 | 0 | 0 | 0 | 1212 |
-| last720d | 2024-12-25 | 61 | 0 | 0 | 0 | 0 | 1213 |
+| 30d | 2026-11-16 | 2 | 0 | 0 | 0 | 0 | 453 |
+| last60d | 2026-10-17 | 4 | 0 | 0 | 0 | 0 | 523 |
+| 90d | 2026-09-17 | 8 | 0 | 0 | 0 | 0 | 683 |
+| last180d | 2026-06-19 | 24 | 0 | 0 | 0 | 0 | 1092 |
+| 360d | 2025-12-21 | 45 | 0 | 0 | 0 | 0 | 1219 |
+| last720d | 2024-12-26 | 62 | 0 | 0 | 0 | 0 | 1220 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [checksums.txt](https://github.com/gitsocial-org/gitsocial/releases/download/v0.31.0/checksums.txt) | 1.0 KiB | `other` |
-| [gitsocial_0.31.0_darwin_amd64.zip](https://github.com/gitsocial-org/gitsocial/releases/download/v0.31.0/gitsocial_0.31.0_darwin_amd64.zip) | 15.0 MiB | `native/darwin/x64` |
-| [gitsocial_0.31.0_darwin_amd64.zip.sbom.json](https://github.com/gitsocial-org/gitsocial/releases/download/v0.31.0/gitsocial_0.31.0_darwin_amd64.zip.sbom.json) | 87.3 KiB | `native/darwin/x64` |
-| [gitsocial_0.31.0_darwin_arm64.zip](https://github.com/gitsocial-org/gitsocial/releases/download/v0.31.0/gitsocial_0.31.0_darwin_arm64.zip) | 13.8 MiB | `native/darwin/arm64` |
-| [gitsocial_0.31.0_darwin_arm64.zip.sbom.json](https://github.com/gitsocial-org/gitsocial/releases/download/v0.31.0/gitsocial_0.31.0_darwin_arm64.zip.sbom.json) | 87.3 KiB | `native/darwin/arm64` |
-| [gitsocial_0.31.0_linux_amd64.tar.gz](https://github.com/gitsocial-org/gitsocial/releases/download/v0.31.0/gitsocial_0.31.0_linux_amd64.tar.gz) | 12.2 MiB | `native/linux/x64` |
-| [gitsocial_0.31.0_linux_amd64.tar.gz.sbom.json](https://github.com/gitsocial-org/gitsocial/releases/download/v0.31.0/gitsocial_0.31.0_linux_amd64.tar.gz.sbom.json) | 80.7 KiB | `native/linux/x64` |
-| [gitsocial_0.31.0_linux_arm64.tar.gz](https://github.com/gitsocial-org/gitsocial/releases/download/v0.31.0/gitsocial_0.31.0_linux_arm64.tar.gz) | 11.2 MiB | `native/linux/arm64` |
-| [gitsocial_0.31.0_linux_arm64.tar.gz.sbom.json](https://github.com/gitsocial-org/gitsocial/releases/download/v0.31.0/gitsocial_0.31.0_linux_arm64.tar.gz.sbom.json) | 80.7 KiB | `native/linux/arm64` |
-| [gitsocial_0.31.0_windows_amd64.zip](https://github.com/gitsocial-org/gitsocial/releases/download/v0.31.0/gitsocial_0.31.0_windows_amd64.zip) | 12.4 MiB | `native/win/x64` |
-| [gitsocial_0.31.0_windows_amd64.zip.sbom.json](https://github.com/gitsocial-org/gitsocial/releases/download/v0.31.0/gitsocial_0.31.0_windows_amd64.zip.sbom.json) | 82.2 KiB | `native/win/x64` |
+| [checksums.txt](https://github.com/gitsocial-org/gitsocial/releases/download/v0.32.0/checksums.txt) | 1.0 KiB | `other` |
+| [gitsocial_0.32.0_darwin_amd64.zip](https://github.com/gitsocial-org/gitsocial/releases/download/v0.32.0/gitsocial_0.32.0_darwin_amd64.zip) | 15.2 MiB | `native/darwin/x64` |
+| [gitsocial_0.32.0_darwin_amd64.zip.sbom.json](https://github.com/gitsocial-org/gitsocial/releases/download/v0.32.0/gitsocial_0.32.0_darwin_amd64.zip.sbom.json) | 87.3 KiB | `native/darwin/x64` |
+| [gitsocial_0.32.0_darwin_arm64.zip](https://github.com/gitsocial-org/gitsocial/releases/download/v0.32.0/gitsocial_0.32.0_darwin_arm64.zip) | 14.0 MiB | `native/darwin/arm64` |
+| [gitsocial_0.32.0_darwin_arm64.zip.sbom.json](https://github.com/gitsocial-org/gitsocial/releases/download/v0.32.0/gitsocial_0.32.0_darwin_arm64.zip.sbom.json) | 87.3 KiB | `native/darwin/arm64` |
+| [gitsocial_0.32.0_linux_amd64.tar.gz](https://github.com/gitsocial-org/gitsocial/releases/download/v0.32.0/gitsocial_0.32.0_linux_amd64.tar.gz) | 12.4 MiB | `native/linux/x64` |
+| [gitsocial_0.32.0_linux_amd64.tar.gz.sbom.json](https://github.com/gitsocial-org/gitsocial/releases/download/v0.32.0/gitsocial_0.32.0_linux_amd64.tar.gz.sbom.json) | 80.7 KiB | `native/linux/x64` |
+| [gitsocial_0.32.0_linux_arm64.tar.gz](https://github.com/gitsocial-org/gitsocial/releases/download/v0.32.0/gitsocial_0.32.0_linux_arm64.tar.gz) | 11.4 MiB | `native/linux/arm64` |
+| [gitsocial_0.32.0_linux_arm64.tar.gz.sbom.json](https://github.com/gitsocial-org/gitsocial/releases/download/v0.32.0/gitsocial_0.32.0_linux_arm64.tar.gz.sbom.json) | 80.7 KiB | `native/linux/arm64` |
+| [gitsocial_0.32.0_windows_amd64.zip](https://github.com/gitsocial-org/gitsocial/releases/download/v0.32.0/gitsocial_0.32.0_windows_amd64.zip) | 12.7 MiB | `native/win/x64` |
+| [gitsocial_0.32.0_windows_amd64.zip.sbom.json](https://github.com/gitsocial-org/gitsocial/releases/download/v0.32.0/gitsocial_0.32.0_windows_amd64.zip.sbom.json) | 82.2 KiB | `native/win/x64` |
 
 ## 改进这些数据
 
@@ -80,4 +80,4 @@ gitsocial 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261215.yml` · 2026-12-15T21:29:09Z._
+_数据快照: `data/card/261216.yml` · 2026-12-16T15:45:49Z._
