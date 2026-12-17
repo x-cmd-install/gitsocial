@@ -14,15 +14,15 @@ x install gitsocial
 
 ## Code insight
 
-Total: **257,211** lines of code across **1354** files in the top 5 languages.
+Total: **271,261** lines of code across **1386** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 228,849 | 17,831 | 19,319 | 1073 |
-| JavaScript | 19,491 | 2,745 | 1,336 | 163 |
-| Json | 6,112 | 0 | 0 | 101 |
-| Sh | 1,585 | 522 | 199 | 15 |
-| Css | 1,023 | 479 | 6 | 2 |
+| Go | 229,493 | 17,874 | 19,360 | 1076 |
+| JavaScript | 20,096 | 3,093 | 1,654 | 168 |
+| Json | 18,849 | 0 | 0 | 125 |
+| Sh | 1,608 | 528 | 200 | 15 |
+| Css | 1,065 | 208 | 12 | 2 |
 
 ## Source
 
@@ -42,18 +42,18 @@ Total: **257,211** lines of code across **1354** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 62 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 1220
+- **Releases**: 62 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 1251
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 2 | 0 | 0 | 0 | 0 | 453 |
-| last60d | 2026-10-17 | 4 | 0 | 0 | 0 | 0 | 523 |
-| 90d | 2026-09-17 | 8 | 0 | 0 | 0 | 0 | 683 |
-| last180d | 2026-06-19 | 24 | 0 | 0 | 0 | 0 | 1092 |
-| 360d | 2025-12-21 | 45 | 0 | 0 | 0 | 0 | 1219 |
-| last720d | 2024-12-26 | 62 | 0 | 0 | 0 | 0 | 1220 |
+| 30d | 2026-11-17 | 2 | 0 | 0 | 0 | 0 | 484 |
+| last60d | 2026-10-18 | 4 | 0 | 0 | 0 | 0 | 554 |
+| 90d | 2026-09-18 | 8 | 0 | 0 | 0 | 0 | 714 |
+| last180d | 2026-06-20 | 24 | 0 | 0 | 0 | 0 | 1123 |
+| 360d | 2025-12-22 | 45 | 0 | 0 | 0 | 0 | 1250 |
+| last720d | 2024-12-27 | 62 | 0 | 0 | 0 | 0 | 1251 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for gitsocial lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T15:45:48Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T07:16:15Z._
