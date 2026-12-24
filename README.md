@@ -48,12 +48,12 @@ Total: **286,752** lines of code across **1484** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 2 | 0 | 0 | 0 | 0 | 550 |
-| last60d | 2026-10-24 | 5 | 0 | 0 | 0 | 0 | 614 |
-| 90d | 2026-09-24 | 8 | 0 | 0 | 0 | 0 | 756 |
-| last180d | 2026-06-26 | 25 | 0 | 0 | 0 | 0 | 1201 |
-| 360d | 2025-12-28 | 46 | 0 | 0 | 0 | 0 | 1330 |
-| last720d | 2025-01-02 | 63 | 0 | 0 | 0 | 0 | 1331 |
+| 30d | 2026-11-24 | 2 | 0 | 0 | 0 | 0 | 550 |
+| last60d | 2026-10-25 | 5 | 0 | 0 | 0 | 0 | 614 |
+| 90d | 2026-09-25 | 8 | 0 | 0 | 0 | 0 | 756 |
+| last180d | 2026-06-27 | 24 | 0 | 0 | 0 | 0 | 1201 |
+| 360d | 2025-12-29 | 46 | 0 | 0 | 0 | 0 | 1330 |
+| last720d | 2025-01-03 | 63 | 0 | 0 | 0 | 0 | 1331 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for gitsocial lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T07:10:52Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T07:20:40Z._
