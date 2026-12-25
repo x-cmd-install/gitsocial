@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 16157007,
       "digest": "sha256:0be565c1857ef694c13dd3506d0edadd8f7ab0984683b4afa4ed5bb79129bf57",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-23T02:15:35Z",
       "updated_at": "2026-12-23T02:17:43Z",
       "browser_download_url": "https://github.com/gitsocial-org/gitsocial/releases/download/v0.33.0/gitsocial_0.33.0_darwin_amd64.zip"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 14912419,
       "digest": "sha256:d7361b99257ff0a6f56810d9fb76e8d57e69e2a1260b0611fdf30433566525ff",
-      "download_count": 5,
+      "download_count": 7,
       "created_at": "2026-12-23T02:15:35Z",
       "updated_at": "2026-12-23T02:17:39Z",
       "browser_download_url": "https://github.com/gitsocial-org/gitsocial/releases/download/v0.33.0/gitsocial_0.33.0_darwin_arm64.zip"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 13254841,
       "digest": "sha256:0eed23d5df23037021fe8088bdf18d7c700aaae27be0194d10a055681af14b15",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-12-23T02:15:35Z",
       "updated_at": "2026-12-23T02:17:36Z",
       "browser_download_url": "https://github.com/gitsocial-org/gitsocial/releases/download/v0.33.0/gitsocial_0.33.0_linux_amd64.tar.gz"
