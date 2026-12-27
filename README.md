@@ -14,14 +14,14 @@ x install gitsocial
 
 ## Code insight
 
-Total: **286,752** lines of code across **1484** files in the top 5 languages.
+Total: **287,356** lines of code across **1488** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 244,413 | 18,685 | 20,290 | 1172 |
-| JavaScript | 20,576 | 3,126 | 1,689 | 169 |
-| Json | 18,938 | 0 | 0 | 126 |
-| Sh | 1,608 | 528 | 200 | 15 |
+| Go | 244,905 | 18,718 | 20,323 | 1175 |
+| JavaScript | 20,675 | 3,126 | 1,693 | 170 |
+| Json | 18,951 | 0 | 0 | 126 |
+| Sh | 1,608 | 529 | 200 | 15 |
 | Css | 1,067 | 208 | 12 | 2 |
 
 ## Source
@@ -33,7 +33,7 @@ Total: **286,752** lines of code across **1484** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.33.0` (2026-12-23)
-- **Last commit**: 2026-12-23
+- **Last commit**: 2026-12-25
 - **Assets in release**: 11
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **286,752** lines of code across **1484** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 63 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 1331
+- **Releases**: 63 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 1351
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 2 | 0 | 0 | 0 | 0 | 550 |
-| last60d | 2026-10-27 | 5 | 0 | 0 | 0 | 0 | 614 |
-| 90d | 2026-09-27 | 8 | 0 | 0 | 0 | 0 | 756 |
-| last180d | 2026-06-29 | 24 | 0 | 0 | 0 | 0 | 1201 |
-| 360d | 2025-12-31 | 46 | 0 | 0 | 0 | 0 | 1330 |
-| last720d | 2025-01-05 | 63 | 0 | 0 | 0 | 0 | 1331 |
+| 30d | 2026-11-27 | 2 | 0 | 0 | 0 | 0 | 462 |
+| last60d | 2026-10-28 | 4 | 0 | 0 | 0 | 0 | 628 |
+| 90d | 2026-09-28 | 7 | 0 | 0 | 0 | 0 | 708 |
+| last180d | 2026-06-30 | 24 | 0 | 0 | 0 | 0 | 1200 |
+| 360d | 2026-01-01 | 46 | 0 | 0 | 0 | 0 | 1350 |
+| last720d | 2025-01-06 | 63 | 0 | 0 | 0 | 0 | 1351 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for gitsocial lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:53:34Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:47:43Z._
