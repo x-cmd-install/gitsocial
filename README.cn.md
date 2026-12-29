@@ -14,11 +14,11 @@ x install gitsocial
 
 ## 代码洞察
 
-合计: **287,356** 行代码（覆盖前 5 种语言、共 **1488** 个文件）。
+合计: **289,376** 行代码（覆盖前 5 种语言、共 **1502** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 244,905 | 18,718 | 20,323 | 1175 |
+| Go | 246,925 | 18,831 | 20,459 | 1189 |
 | JavaScript | 20,675 | 3,126 | 1,693 | 170 |
 | Json | 18,951 | 0 | 0 | 126 |
 | Sh | 1,608 | 529 | 200 | 15 |
@@ -32,8 +32,8 @@ x install gitsocial
 
 ## 发布
 
-- **最新版本**: `v0.33.0` (2026-12-23)
-- **最近提交**: 2026-12-25
+- **最新版本**: `v0.34.0` (2026-12-28)
+- **最近提交**: 2026-12-27
 - **Release 含资产**: 11 个
 
 ## 流行度
@@ -42,34 +42,34 @@ x install gitsocial
 
 ## 累计统计
 
-- **发布数**: 63 · **已合并 PR**: 0 · **开放 PR**: 0 · **已关闭 issue**: 0 · **开放 issue**: 0 · **提交数**: 1351
+- **发布数**: 64 · **已合并 PR**: 0 · **开放 PR**: 0 · **已关闭 issue**: 0 · **开放 issue**: 0 · **提交数**: 1358
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 2 | 0 | 0 | 0 | 0 | 462 |
-| last60d | 2026-10-29 | 4 | 0 | 0 | 0 | 0 | 628 |
-| 90d | 2026-09-29 | 7 | 0 | 0 | 0 | 0 | 708 |
-| last180d | 2026-07-01 | 24 | 0 | 0 | 0 | 0 | 1200 |
-| 360d | 2026-01-02 | 46 | 0 | 0 | 0 | 0 | 1350 |
-| last720d | 2025-01-07 | 63 | 0 | 0 | 0 | 0 | 1351 |
+| 30d | 2026-11-29 | 3 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-30 | 5 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-30 | 8 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-02 | 24 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-03 | 47 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-08 | 64 | 0 | 0 | 0 | 0 | 1358 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [checksums.txt](https://github.com/gitsocial-org/gitsocial/releases/download/v0.33.0/checksums.txt) | 1.0 KiB | `other` |
-| [gitsocial_0.33.0_darwin_amd64.zip](https://github.com/gitsocial-org/gitsocial/releases/download/v0.33.0/gitsocial_0.33.0_darwin_amd64.zip) | 15.4 MiB | `native/darwin/x64` |
-| [gitsocial_0.33.0_darwin_amd64.zip.sbom.json](https://github.com/gitsocial-org/gitsocial/releases/download/v0.33.0/gitsocial_0.33.0_darwin_amd64.zip.sbom.json) | 87.3 KiB | `native/darwin/x64` |
-| [gitsocial_0.33.0_darwin_arm64.zip](https://github.com/gitsocial-org/gitsocial/releases/download/v0.33.0/gitsocial_0.33.0_darwin_arm64.zip) | 14.2 MiB | `native/darwin/arm64` |
-| [gitsocial_0.33.0_darwin_arm64.zip.sbom.json](https://github.com/gitsocial-org/gitsocial/releases/download/v0.33.0/gitsocial_0.33.0_darwin_arm64.zip.sbom.json) | 87.3 KiB | `native/darwin/arm64` |
-| [gitsocial_0.33.0_linux_amd64.tar.gz](https://github.com/gitsocial-org/gitsocial/releases/download/v0.33.0/gitsocial_0.33.0_linux_amd64.tar.gz) | 12.6 MiB | `native/linux/x64` |
-| [gitsocial_0.33.0_linux_amd64.tar.gz.sbom.json](https://github.com/gitsocial-org/gitsocial/releases/download/v0.33.0/gitsocial_0.33.0_linux_amd64.tar.gz.sbom.json) | 80.7 KiB | `native/linux/x64` |
-| [gitsocial_0.33.0_linux_arm64.tar.gz](https://github.com/gitsocial-org/gitsocial/releases/download/v0.33.0/gitsocial_0.33.0_linux_arm64.tar.gz) | 11.6 MiB | `native/linux/arm64` |
-| [gitsocial_0.33.0_linux_arm64.tar.gz.sbom.json](https://github.com/gitsocial-org/gitsocial/releases/download/v0.33.0/gitsocial_0.33.0_linux_arm64.tar.gz.sbom.json) | 80.7 KiB | `native/linux/arm64` |
-| [gitsocial_0.33.0_windows_amd64.zip](https://github.com/gitsocial-org/gitsocial/releases/download/v0.33.0/gitsocial_0.33.0_windows_amd64.zip) | 12.9 MiB | `native/win/x64` |
-| [gitsocial_0.33.0_windows_amd64.zip.sbom.json](https://github.com/gitsocial-org/gitsocial/releases/download/v0.33.0/gitsocial_0.33.0_windows_amd64.zip.sbom.json) | 82.2 KiB | `native/win/x64` |
+| [checksums.txt](https://github.com/gitsocial-org/gitsocial/releases/download/v0.34.0/checksums.txt) | 1.0 KiB | `other` |
+| [gitsocial_0.34.0_darwin_amd64.zip](https://github.com/gitsocial-org/gitsocial/releases/download/v0.34.0/gitsocial_0.34.0_darwin_amd64.zip) | 15.4 MiB | `native/darwin/x64` |
+| [gitsocial_0.34.0_darwin_amd64.zip.sbom.json](https://github.com/gitsocial-org/gitsocial/releases/download/v0.34.0/gitsocial_0.34.0_darwin_amd64.zip.sbom.json) | 87.3 KiB | `native/darwin/x64` |
+| [gitsocial_0.34.0_darwin_arm64.zip](https://github.com/gitsocial-org/gitsocial/releases/download/v0.34.0/gitsocial_0.34.0_darwin_arm64.zip) | 14.3 MiB | `native/darwin/arm64` |
+| [gitsocial_0.34.0_darwin_arm64.zip.sbom.json](https://github.com/gitsocial-org/gitsocial/releases/download/v0.34.0/gitsocial_0.34.0_darwin_arm64.zip.sbom.json) | 87.3 KiB | `native/darwin/arm64` |
+| [gitsocial_0.34.0_linux_amd64.tar.gz](https://github.com/gitsocial-org/gitsocial/releases/download/v0.34.0/gitsocial_0.34.0_linux_amd64.tar.gz) | 12.7 MiB | `native/linux/x64` |
+| [gitsocial_0.34.0_linux_amd64.tar.gz.sbom.json](https://github.com/gitsocial-org/gitsocial/releases/download/v0.34.0/gitsocial_0.34.0_linux_amd64.tar.gz.sbom.json) | 80.7 KiB | `native/linux/x64` |
+| [gitsocial_0.34.0_linux_arm64.tar.gz](https://github.com/gitsocial-org/gitsocial/releases/download/v0.34.0/gitsocial_0.34.0_linux_arm64.tar.gz) | 11.6 MiB | `native/linux/arm64` |
+| [gitsocial_0.34.0_linux_arm64.tar.gz.sbom.json](https://github.com/gitsocial-org/gitsocial/releases/download/v0.34.0/gitsocial_0.34.0_linux_arm64.tar.gz.sbom.json) | 80.7 KiB | `native/linux/arm64` |
+| [gitsocial_0.34.0_windows_amd64.zip](https://github.com/gitsocial-org/gitsocial/releases/download/v0.34.0/gitsocial_0.34.0_windows_amd64.zip) | 12.9 MiB | `native/win/x64` |
+| [gitsocial_0.34.0_windows_amd64.zip.sbom.json](https://github.com/gitsocial-org/gitsocial/releases/download/v0.34.0/gitsocial_0.34.0_windows_amd64.zip.sbom.json) | 82.2 KiB | `native/win/x64` |
 
 ## 改进这些数据
 
@@ -80,4 +80,4 @@ gitsocial 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261228.yml` · 2026-12-28T07:49:39Z._
+_数据快照: `data/card/261229.yml` · 2026-12-29T08:09:05Z._
