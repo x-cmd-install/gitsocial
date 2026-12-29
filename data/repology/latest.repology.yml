@@ -1,9 +1,21 @@
+- repo: vaur
+  srcname: gitsocial-bin
+  binname: gitsocial-bin
+  visiblename: gitsocial-bin
+  version: 0.33.0
+  origversion: 0.33.0-1
+  status: outdated
+  summary: 'Git-native cross-forge collaboration: posts, issues, PRs, releases, all in your repo'
+  maintainers:
+    - dominiquini@aur
+  licenses:
+    - MIT
 - repo: aur
   srcname: gitsocial-bin
   binname: gitsocial-bin
   visiblename: gitsocial-bin
-  version: 0.31.0
-  origversion: 0.31.0-1
+  version: 0.34.0
+  origversion: 0.34.0-1
   status: unique
   summary: 'Git-native cross-forge collaboration: posts, issues, PRs, releases, all in your repo'
   maintainers:
